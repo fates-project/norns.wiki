@@ -4,7 +4,7 @@ norns source now has submodules so it needs to pull those in  - so cloning from 
 
 ```
 cd ~
-git clone https://github.com/monome/norns.git --recurse-submodules
+git clone https://github.com/fates-project/norns.git --recurse-submodules
 cd norns
 ./waf configure
 ./waf
